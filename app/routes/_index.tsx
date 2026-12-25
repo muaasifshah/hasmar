@@ -7,19 +7,21 @@ import FacilityCard from "~/ui/FacilityCard";
 import SponsorCard from "~/ui/SponsorCard";
 
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
+import Section from "~/ui/Section";
+import SectionHeading from "~/ui/SectionHeading";
+import Strengths from "~/ui/Strengths";
+import { OfferingCards } from "~/ui/Offerings";
 import { useLoaderData } from "@remix-run/react";
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  const baseURL = process.env.VITE_BASE_URL;
-  const data = await api.get(baseURL + "/homepage");
-  return json(data.data);
+  return json(content.homepage);
 };
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "The HaSMaR Institute" },
-    { name: "description", content: "Welcome to The HaSMaR Institute" },
+    { title: "HaSMaR Global" },
+    { name: "description", content: "Welcome to HaSMaR Global" },
     {
       name: "keywords",
       content:
@@ -29,12 +31,20 @@ export const meta: MetaFunction = () => {
 };
 
 export default function Index() {
-  const { hero, about, product, testimonial, facility, sponsor } =
+  const { hero, about, product, testimonial, facility, sponsor, strengths, featured } =
     useLoaderData<typeof loader>();
   return (
     <>
       <HeroCard hero={hero} />
       <AboutCard about={about} />
+      <Strengths strengths={strengths} />
+      <Section>
+        <SectionHeading
+          title={featured.title}
+          description={featured.description}
+        />
+        <OfferingCards items={featured.items} />
+      </Section>
       <ProductCard product={product} />
       <TestimonialCard testimonial={testimonial} />
       <FacilityCard facility={facility} />

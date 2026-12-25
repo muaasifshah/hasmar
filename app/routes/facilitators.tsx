@@ -6,18 +6,17 @@ import AboutCard from "~/ui/AboutCard";
 import EasystepCard from "~/ui/EasystepCard";
 
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
+import Section from "~/ui/Section";
 import { useLoaderData, useLocation } from "@remix-run/react";
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  const baseURL = process.env.VITE_BASE_URL;
-  const data = await api.get(baseURL + "/facilitatorspage");
-  return json(data.data);
+  return json(content.facilitatorspage);
 };
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "Facilitators - HaSMaR" },
+    { title: "Facilitators - HaSMaR Global" },
     {
       name: "description",
       content: "Our team of dedicated facilitators is committed to guiding",
@@ -33,11 +32,16 @@ export const meta: MetaFunction = () => {
 export default function Facilitators() {
   const { pathname } = useLocation();
 
-  const { pageheader, videobanner, perks, about, easystep } =
+  const { pageheader, videobanner, perks, about, easystep, text } =
     useLoaderData<typeof loader>();
   return (
     <>
       <PageHeader pageheader={pageheader} />
+      <Section>
+        <p className="mx-auto max-w-3xl text-center text-xl font-semibold leading-9 text-gray-900 dark:text-white">
+          {text}
+        </p>
+      </Section>
       <VideobannerCard videobanner={videobanner} />
       <PerksCard perks={perks} />
       <AboutCard about={about} path={pathname} />

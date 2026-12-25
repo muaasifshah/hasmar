@@ -3,7 +3,7 @@ import AuthCard from "~/ui/AuthCard";
 import SignUpForm from "~/ui/SignUpForm";
 
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
 import { useActionData, useLoaderData, useNavigate } from "@remix-run/react";
 
 import { z } from "zod";
@@ -41,14 +41,12 @@ export const action = async ({ request }: ActionFunctionArgs) => {
 };
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  const baseURL = process.env.VITE_BASE_URL;
-  const data = await api.get(baseURL + "/signup");
-  return json(data.data);
+  return json(content.signup);
 };
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "Sign In - HaSMaR" },
+    { title: "Sign In - HaSMaR Global" },
     {
       name: "description",
       content: "We assume you accept these terms and conditions.",

@@ -3,18 +3,16 @@ import PageHeader from "~/ui/PageHeader";
 import FaqCard from "~/ui/FaqCard";
 
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
 import { useLoaderData } from "@remix-run/react";
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  const baseURL = process.env.VITE_BASE_URL;
-  const data = await api.get(baseURL + "/faqpage");
-  return json(data.data);
+  return json(content.faqpage);
 };
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "FAQ - HaSMaR" },
+    { title: "FAQ - HaSMaR Global" },
     {
       name: "description",
       content: "Questions On Your Mind?",

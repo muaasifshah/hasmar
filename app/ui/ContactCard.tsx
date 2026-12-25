@@ -1,18 +1,11 @@
-import { useState } from "react";
-import { Form } from "@remix-run/react";
+import { useEffect, useRef } from "react";
+import { useFetcher } from "@remix-run/react";
 import { IconName } from "public/icons/name";
+import type { ContactResult } from "~/lib/contact.server";
 import Icon from "./Icon/Icon";
 
-// Define the types for form fields and contact object
 interface FormField {
-  type:
-    | "text"
-    | "email"
-    | "password"
-    | "textarea"
-    | "submit"
-    | "reset"
-    | "button";
+  type: "text" | "email" | "tel" | "textarea" | "submit";
   name: string;
   text: string;
   required?: boolean;
@@ -27,53 +20,56 @@ interface ContactProps {
   };
 }
 
+const fieldClass =
+  "w-full rounded-xl border border-blue-brand/30 px-5 py-3.5 text-sm text-gray-700 focus:border-blue-brand focus:outline-none focus:ring-1 focus:ring-blue-brand";
+
 export default function ContactCard({ contact }: ContactProps) {
-  // State to manage form field values and errors
-  const [formValues, setFormValues] = useState<{ [key: string]: string }>({});
-  const [errors, setErrors] = useState<{ [key: string]: string }>({});
+  const fetcher = useFetcher<ContactResult>();
+  const formRef = useRef<HTMLFormElement>(null);
+  const isSending = fetcher.state !== "idle";
+  const result = fetcher.data;
+  const fieldErrors = result && !result.ok ? (result.fieldErrors ?? {}) : {};
 
-  // Utility function to get a valid button type
-  const getButtonType = (
-    type: string,
-  ): "submit" | "reset" | "button" | undefined => {
-    return ["submit", "reset", "button"].includes(
-      type as "submit" | "reset" | "button",
-    )
-      ? (type as "submit" | "reset" | "button")
-      : undefined;
-  };
-
-  // Handle form field changes
-  const handleChange = (
-    e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>,
-  ) => {
-    const { name, value } = e.target;
-    setFormValues((prev) => ({ ...prev, [name]: value }));
-  };
-
-  // Validate form fields
-  const validate = (): boolean => {
-    let isValid = true;
-    const newErrors: { [key: string]: string } = {};
-
-    contact.form.forEach((field) => {
-      if (field.required && !formValues[field.name]) {
-        newErrors[field.name] = "This field is required.";
-        isValid = false;
-      }
-    });
-
-    setErrors(newErrors);
-    return isValid;
-  };
-
-  // Handle form submission
-  const handleSubmit = (e: React.FormEvent) => {
-    e.preventDefault();
-    if (validate()) {
-      // Handle form submission logic here
-      console.log("Form submitted successfully with values:", formValues);
+  // Clear the form only after the message has really been sent.
+  useEffect(() => {
+    if (fetcher.state === "idle" && fetcher.data?.ok) {
+      formRef.current?.reset();
     }
+  }, [fetcher.state, fetcher.data]);
+
+  const inputs = contact.form.filter(
+    (field) => field.type !== "textarea" && field.type !== "submit",
+  );
+  const textareas = contact.form.filter((field) => field.type === "textarea");
+  const submit = contact.form.find((field) => field.type === "submit");
+
+  const renderField = (field: FormField) => {
+    const error = fieldErrors[field.name];
+    const classes = `${fieldClass} ${error ? "border-red-500" : ""}`;
+    const props = {
+      id: field.name,
+      name: field.name,
+      placeholder: field.text,
+      required: field.required,
+      "aria-label": field.text.replace("*", ""),
+      "aria-invalid": error ? true : undefined,
+      "aria-describedby": error ? `${field.name}-error` : undefined,
+      className: classes,
+    };
+    return (
+      <div key={field.name} className="w-full">
+        {field.type === "textarea" ? (
+          <textarea {...props} rows={4} className={`min-h-48 ${classes}`} />
+        ) : (
+          <input {...props} type={field.type} />
+        )}
+        {error && (
+          <p id={`${field.name}-error`} className="text-red-500 text-sm">
+            {error}
+          </p>
+        )}
+      </div>
+    );
   };
 
   return (
@@ -88,9 +84,9 @@ export default function ContactCard({ contact }: ContactProps) {
               {contact.title}
             </h3>
             <div className="space-y-8">
-              {contact.stat.map((item, index) => (
+              {contact.stat.map((item) => (
                 <div
-                  key={index}
+                  key={item.title}
                   className="flex items-center space-x-4 border-t-[1px] border-blue-brand/30 pt-8 text-gray-900 first:border-t-0 first:pt-0 dark:text-white"
                 >
                   <div className="flex h-[3.75rem] w-[3.75rem] flex-shrink-0 items-center justify-center rounded-full bg-blue-brand/10 fill-blue-brand text-center">
@@ -111,106 +107,49 @@ export default function ContactCard({ contact }: ContactProps) {
             </div>
           </div>
           <div className="relative" data-aos="fade-up" data-aos-delay="100">
-            <Form
-              className="flex flex-col gap-7"
+            <fetcher.Form
+              ref={formRef}
               method="post"
-              action="#"
-              onSubmit={handleSubmit}
+              className="flex flex-col gap-7"
             >
-              <div className="flex flex-col gap-7 md:flex-row">
-                {contact.form
-                  .filter(
-                    (item) =>
-                      item.type !== "textarea" && item.type !== "submit",
-                  )
-                  .slice(0, 2)
-                  .map((item, i) => (
-                    <div key={i} className="w-full">
-                      <input
-                        type={item.type}
-                        name={item.name}
-                        id={item.name}
-                        placeholder={item.text}
-                        required={item.required}
-                        value={formValues[item.name] || ""}
-                        onChange={handleChange}
-                        className={`w-full rounded-xl border border-blue-brand/30 px-5 py-3.5 text-sm text-gray-700 focus:border-blue-brand focus:outline-none focus:ring-1 focus:ring-blue-brand ${errors[item.name] ? "border-red-500" : ""}`}
-                      />
-                      {errors[item.name] && (
-                        <p className="text-red-500 text-sm">
-                          {errors[item.name]}
-                        </p>
-                      )}
-                    </div>
-                  ))}
+              <div className="grid grid-cols-1 gap-7 md:grid-cols-2">
+                {inputs.map(renderField)}
               </div>
-              <div className="flex flex-col gap-7 md:flex-row">
-                {contact.form
-                  .filter(
-                    (item) =>
-                      item.type !== "textarea" && item.type !== "submit",
-                  )
-                  .slice(2, 4)
-                  .map((item, i) => (
-                    <div key={i} className="w-full">
-                      <input
-                        type={item.type}
-                        name={item.name}
-                        id={item.name}
-                        placeholder={item.text}
-                        required={item.required}
-                        value={formValues[item.name] || ""}
-                        onChange={handleChange}
-                        className={`w-full rounded-xl border border-blue-brand/30 px-5 py-3.5 text-sm text-gray-700 focus:border-blue-brand focus:outline-none focus:ring-1 focus:ring-blue-brand ${errors[item.name] ? "border-red-500" : ""}`}
-                      />
-                      {errors[item.name] && (
-                        <p className="text-red-500 text-sm">
-                          {errors[item.name]}
-                        </p>
-                      )}
-                    </div>
-                  ))}
-              </div>
-              {contact.form
-                .filter((item) => item.type === "textarea")
-                .map((item, i) => (
-                  <div key={i} className="w-full">
-                    <textarea
-                      name={item.name}
-                      id={item.name}
-                      placeholder={item.text}
-                      required={item.required}
-                      value={formValues[item.name] || ""}
-                      onChange={handleChange}
-                      className={`min-h-48 w-full rounded-xl border border-blue-brand/30 px-5 py-3.5 text-sm text-gray-700 focus:border-blue-brand focus:outline-none focus:ring-1 focus:ring-blue-brand ${errors[item.name] ? "border-red-500" : ""}`}
-                      rows={4}
+              {textareas.map(renderField)}
+              <input
+                type="text"
+                name="website"
+                tabIndex={-1}
+                autoComplete="off"
+                aria-hidden="true"
+                className="hidden"
+              />
+              {submit && (
+                <div>
+                  <button
+                    type="submit"
+                    disabled={isSending}
+                    className="relative box-border inline-flex h-12 items-center justify-center rounded-full bg-blue-brand px-6 py-3 pl-[1.625rem] pr-[3.7rem] text-base font-medium leading-none tracking-[0.04rem] text-white transition-all duration-300 hover:translate-y-[-2px] hover:shadow-lg hover:brightness-[1.08] focus:translate-y-[-2px] focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-200 focus:ring-offset-2 focus:ring-offset-transparent focus:brightness-[1.08] active:brightness-[1] disabled:opacity-60 max-xs:pr-[3.45rem] max-xs:text-[14px] md:h-[3.25rem] xl:text-[1.125rem]"
+                  >
+                    {isSending ? "Sending..." : submit.text}
+                    <Icon
+                      id="arrow-long-right"
+                      className="absolute right-0 m-[0.438rem] h-[2.5rem] w-[2.5rem] rounded-full bg-white bg-opacity-35 fill-white p-[0.6rem] max-xs:m-[.4rem] max-xs:h-[2.35rem] max-xs:w-[2.35rem]"
                     />
-                    {errors[item.name] && (
-                      <p className="text-red-500 text-sm">
-                        {errors[item.name]}
-                      </p>
-                    )}
-                  </div>
-                ))}
-              {contact.form
-                .filter((item) => item.type === "submit")
-                .map((item, i) => (
-                  <div className="inline-block" key={i}>
-                    <button
-                      type={getButtonType(item.type)}
-                      name={item.name}
-                      id={item.name}
-                      className="relative box-border inline-flex h-12 items-center justify-center rounded-full bg-blue-brand px-6 py-3 pl-[1.625rem] pr-[3.7rem] text-base font-medium leading-none tracking-[0.04rem] text-white transition-all duration-300 hover:translate-y-[-2px] hover:shadow-lg hover:brightness-[1.08] focus:translate-y-[-2px] focus:shadow-lg focus:outline-none focus:ring-2 focus:ring-blue-200 focus:ring-offset-2 focus:ring-offset-transparent focus:brightness-[1.08] active:brightness-[1] max-xs:pr-[3.45rem] max-xs:text-[14px] md:h-[3.25rem] xl:text-[1.125rem]"
-                    >
-                      {item.text}
-                      <Icon
-                        id="arrow-long-right"
-                        className="absolute right-0 m-[0.438rem] h-[2.5rem] w-[2.5rem] rounded-full bg-white bg-opacity-35 fill-white p-[0.6rem] max-xs:m-[.4rem] max-xs:h-[2.35rem] max-xs:w-[2.35rem]"
-                      />
-                    </button>
-                  </div>
-                ))}
-            </Form>
+                  </button>
+                </div>
+              )}
+              <p role="status" className="font-semibold">
+                {!isSending && result?.ok && (
+                  <span className="text-green-600">
+                    Thank you. Your message has been sent.
+                  </span>
+                )}
+                {!isSending && result && !result.ok && result.error && (
+                  <span className="text-red-600">{result.error}</span>
+                )}
+              </p>
+            </fetcher.Form>
           </div>
         </div>
       </div>

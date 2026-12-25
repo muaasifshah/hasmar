@@ -3,8 +3,8 @@
     "hero": {
       "id": "1",
       "subtitle": "Welcome to",
-      "title": "The HaSMaR Institute",
-      "description": "We enable individuals and couples to create honorable and sustainable marriage relationships.",
+      "title": "HaSMaR Global",
+      "description": "We Help Individuals and Couples to Create and Enjoy Honorable and Sustainable Marriage Relationships.",
       "image": "/img/hero.jpg",
       "buttons": [
         {
@@ -13,7 +13,7 @@
         },
         {
           "title": "Take an Assessment",
-          "link": "/couples"
+          "link": "/assessments"
         }
       ]
     },
@@ -23,8 +23,8 @@
         "subtitle": "About Us",
         "title": "Who We Are",
         "description": [
-          "HaSMaR Institute stands for Harmony, Support, and Mutual Respect, the core principles that guide our approach to relationship counseling and therapy. Founded on the belief that every couple deserves a chance to thrive, our institute offers a range of specialized programs and services designed to support couples in overcoming obstacles and strengthening their bond.",
-          "Our holistic approach to relationship therapy focuses on fostering open communication and rebuilding trust."
+          "HaSMaR Global is a marriage and family life organization dedicated to helping individuals and couples build and enjoy honorable and sustainable marriages. We offer family life education, coaching, mentoring, and pastoral counseling, along with practical tools and resources for every stage of the marriage journey.",
+          "Our work draws on more than two decades of experience coaching and mentoring young adults and firsthand marriage experience. We bring together professionals from around the world to help singles prepare for marriage and couples strengthen their relationships."
         ],
         "image": "/img/aboutImg01.jpg",
         "video": "https://www.youtube.com/watch?v=D0UnqGm_miA"
@@ -91,14 +91,14 @@
       ]
     },
     "testimonial": {
-      "subtitle": "Client Reviews",
+      "subtitle": "Client Reviews and Testimonials",
       "title": "What Our Clients Are Saying",
       "testimonials": [
         {
           "id": "1",
           "title": "Harry and Marry",
           "designation": "Happy Couples",
-          "description": "I was hesitant about seeking therapy for my relationship issues, but HaSMaR Institute made me feel comfortable and supported from the moment I walked in. The counselor's empathy and expertise helped me gain valuable insights.",
+          "description": "I was hesitant about seeking therapy for my relationship issues, but HaSMaR Global made me feel comfortable and supported from the moment I walked in. The counselor's empathy and expertise helped me gain valuable insights.",
           "image": "/img/testimonial01.png",
           "link": "#"
         },
@@ -106,7 +106,7 @@
           "id": "2",
           "title": "David and Rachel",
           "designation": "Happy Couples",
-          "description": "Attending the couples workshop at HaSMaR Institute was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
+          "description": "Attending the couples workshop at HaSMaR Global was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
           "image": "/img/testimonial02.png",
           "link": "#"
         },
@@ -114,7 +114,7 @@
           "id": "3",
           "title": "Michael and Emily",
           "designation": "Happy Couples",
-          "description": "HaSMaR Institute has been instrumental in helping us navigate the challenges of blending our families. The counselors provided us with practical strategies and emotional support as we worked through our differences.",
+          "description": "HaSMaR Global has been instrumental in helping us navigate the challenges of blending our families. The counselors provided us with practical strategies and emotional support as we worked through our differences.",
           "image": "/img/testimonial03.png",
           "link": "#"
         },
@@ -122,7 +122,7 @@
           "id": "4",
           "title": "Mark and Julia",
           "designation": "Happy Couples",
-          "description": "Attending the couples workshop at HaSMaR Institute was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
+          "description": "Attending the couples workshop at HaSMaR Global was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
           "image": "/img/testimonial03.png",
           "link": "#"
         }
@@ -163,7 +163,7 @@
         {
           "id": "5",
           "title": "Engagement",
-          "description": "Welcome to our Solo Engagement program at HaSMaR Institute, where individual growth meets relationship enhancement.",
+          "description": "Welcome to our Solo Engagement program at HaSMaR Global, where individual growth meets relationship enhancement.",
           "image": "/img/engagement.png",
           "link": "#"
         }
@@ -204,13 +204,76 @@
           "link": "#"
         }
       ]
+    },
+    "strengths": {
+      "subtitle": "Why Choose Us",
+      "title": "Our Five Cardinal Strengths",
+      "description": "We bring professional training, practical mentoring experience, and a Christian commitment to helping singles prepare for marriage and couples build honorable and sustainable marriages.",
+      "items": [
+        {
+          "title": "Certified Family Life Educators",
+          "description": "We draw on academic training and knowledge of marriage and family life to help you understand what it takes to build a healthy and lasting marriage."
+        },
+        {
+          "title": "Certified Master Life Coaches",
+          "description": "We are passionate about helping people grow. Through coaching, we help you clarify your goals, recognize what needs to change, and take practical steps toward it."
+        },
+        {
+          "title": "Experienced Couple Mentors",
+          "description": "We bring professionals with several decades of marriage mentoring experience to help couples navigate challenges and grow together."
+        },
+        {
+          "title": "Ordained Pastoral Counselors",
+          "description": "We understand that God has called, anointed, and sent us for this mission. We offer compassionate, biblically grounded counsel as you prepare for marriage or work to strengthen it."
+        },
+        {
+          "title": "Experienced Change Leaders",
+          "description": "We draw on practical experience in leading change to help you turn what you learn into habits that support your relationship over time."
+        }
+      ]
+    },
+    "featured": {
+      "title": "Our Featured Assessments and Blueprints",
+      "description": "HaSMaR Global has developed very high quality research-based assessments with companion Blueprints. The assessment helps you see your strengths and identify areas for growth, while the Blueprint gives you practical steps for growth and development.",
+      "items": [
+        {
+          "id": "readiness",
+          "image": "/img/programs/readiness.webp",
+          "alt": "HaSMaR Readiness Assessment and The Marriage Readiness Blueprint",
+          "description": "Explore your readiness across 12 areas and 48 characteristics of marriage and family life, identify your strengths, and see where you need to develop. The companion Marriage Readiness Blueprint for Singles offers 12 principles, 24 strategies, and 36 actions to guide your preparation."
+        },
+        {
+          "id": "proper-match",
+          "image": "/img/programs/proper-match.webp",
+          "alt": "HaSMaR Proper Match Assessment and The Marriage Alignment Blueprint",
+          "description": "Explore where you and your partner align, where your expectations differ, and what you need to discuss and consider before marriage. The companion Marriage Alignment Blueprint guides those conversations and helps you agree on practical next steps. It covers Compatibility, Honorability, and Sustainability."
+        },
+        {
+          "id": "better-together",
+          "image": "/img/programs/better-together.webp",
+          "alt": "HaSMaR Better Together Assessment and Valuable Decorations for Your Marriage",
+          "description": "Grounded in the biblical truth that “two are better than one,” the assessment helps married individuals and couples understand what is working well in their marriage and where there is room to grow. Its companion guide, Valuable Decorations for Your Marriage, offers practical ways to build on those strengths, address areas for growth, and nurture an honorable and sustainable marriage."
+        },
+        {
+          "id": "nobleman",
+          "image": "/img/programs/nobleman.webp",
+          "alt": "The NobleMan Development Assessment and The NobleMan Blueprint",
+          "description": "Helps you reflect on your growth in areas such as identity, purpose, self-mastery, career, business, and family leadership. The companion The NobleMan Blueprint helps you develop the character and habits needed for honorable family leadership."
+        },
+        {
+          "id": "virtuous-woman",
+          "image": "/img/programs/virtuous-woman.webp",
+          "alt": "The Virtuous Woman Development Assessment and The Virtuous Woman Blueprint",
+          "description": "Inspired by Proverbs 31:10–31, this assessment helps you reflect on your character, purpose, wisdom, and preparation for marriage and family life. The companion The Virtuous Woman Blueprint helps you put those insights into practice."
+        }
+      ]
     }
   },
   "footer": {
     "image": "/img/footer_bg.jpg",
     "prefooter": {
       "title": "Subscribe to Our Newsletter",
-      "subtitle": "We’ll share practical tips and tools for couples on a weekly basis.",
+      "subtitle": "Get practical, faith-centered guidance on marriage preparation and relationship growth.",
       "newsletter": {
         "placeholder": "Enter your email",
         "buttonTitle": "Subscribe"
@@ -257,30 +320,30 @@
             "value": "3000"
           }
         ],
-        "greeting": "Thank you for visiting HaSMaR Institute!"
+        "greeting": "Helping Individuals and Couples Create and Enjoy Honorable and Sustainable Marriage Relationships."
       },
       "links": [
         {
           "title": "Quick links",
           "links": [
             {
-              "title": "About Us",
+              "title": "About",
               "link": "/about"
             },
             {
-              "title": "Contact Us",
+              "title": "Contact",
               "link": "/contact"
             },
             {
-              "title": "FAQ's",
+              "title": "FAQs",
               "link": "/faq"
             },
             {
-              "title": "Privacy",
+              "title": "Privacy Policy",
               "link": "/privacypolicy"
             },
             {
-              "title": "Terms and Conditions",
+              "title": "Terms of Use",
               "link": "/termsconditions"
             }
           ]
@@ -313,7 +376,7 @@
       ]
     },
     "copyright": {
-      "text": "Copyright © 2025 HaSMaR Institute. All rights reserved."
+      "text": "Copyright © 2026 HaSMaR Global. All rights reserved."
     }
   },
   "aboutpage": {
@@ -328,8 +391,8 @@
         "subtitle": "About Us",
         "title": "Who We Are",
         "description": [
-          "HaSMaR Institute stands for Harmony, Support, and Mutual Respect, the core principles that guide our approach to relationship counseling and therapy. Founded on the belief that every couple deserves a chance to thrive, our institute offers a range of specialized programs and services designed to support couples in overcoming obstacles and strengthening their bond.",
-          "Our holistic approach to relationship therapy focuses on fostering open communication and rebuilding trust."
+          "HaSMaR Global is a marriage and family life organization dedicated to helping individuals and couples build and enjoy honorable and sustainable marriages. We offer family life education, coaching, mentoring, and pastoral counseling, along with practical tools and resources for every stage of the marriage journey.",
+          "Our work draws on more than two decades of experience coaching and mentoring young adults and firsthand marriage experience. We bring together professionals from around the world to help singles prepare for marriage and couples strengthen their relationships."
         ],
         "image": "/img/aboutImg01.jpg",
         "video": "https://www.youtube.com/watch?v=D0UnqGm_miA"
@@ -482,47 +545,35 @@
         }
       ]
     },
-    "corevalues":{
-      "subtitle":"Our Core Values",
-      "title":"We Believe in",
+    "corevalues": {
+      "subtitle": "Our Core Values",
+      "title": "Our Core Values",
       "values": [
-      {
-        "id": "1",
-        "image": "/img/icon-hand.png",
-        "title": "Your Financial Habit",
-        "description": "Welcome to HaSMaR, where our Solo Evaluation offers versatile applications to support couples in their journey toward a stronger, more fulfilling relationship."
-      },
-      {
-        "id": "2",
-        "image": "/img/icon-fight.png",
-        "title": "Your Conflict Styles",
-        "description": "Welcome to HaSMaR, where our Solo Evaluation offers versatile applications to support couples in their journey toward a stronger, more fulfilling relationship."
-      },
-      {
-        "id": "3",
-        "image": "/img/icon-love.png",
-        "title": "Your Relationship Vision",
-        "description": "Welcome to HaSMaR, where our Solo Evaluation offers versatile applications to support couples in their journey toward a stronger, more fulfilling relationship."
-      },
-      {
-        "id": "4",
-        "image": "/img/icon-love-2.png",
-        "title": "Your Chemistry",
-        "description": "Welcome to HaSMaR, where our Solo Evaluation offers versatile applications to support couples in their journey toward a stronger, more fulfilling relationship."
-      },
-      {
-        "id": "5",
-        "image": "/img/icon-speaking.png",
-        "title": "Your Talk Skills",
-        "description": "Welcome to HaSMaR, where our Solo Evaluation offers versatile applications to support couples in their journey toward a stronger, more fulfilling relationship."
-      },
-      {
-        "id": "6",
-        "image": "/img/icon-link.png",
-        "title": "Your Spiritual Connection",
-        "description": "Welcome to HaSMaR, where our Solo Evaluation offers versatile applications to support couples in their journey toward a stronger, more fulfilling relationship."
-      }
-    ]
+        {
+          "id": "1",
+          "image": "/img/icon-hand.png",
+          "title": "Wisdom",
+          "description": "We apply sound knowledge, insight, and discernment to guide individuals and couples in their marriage and family life decisions."
+        },
+        {
+          "id": "2",
+          "image": "/img/icon-fight.png",
+          "title": "Excellence",
+          "description": "We deliver high-quality programs, services, and resources that meet the needs of those we serve while making responsible use of time and resources."
+        },
+        {
+          "id": "3",
+          "image": "/img/icon-love.png",
+          "title": "Leadership",
+          "description": "We serve with passion, lead with integrity, and earn trust by honoring our commitments."
+        },
+        {
+          "id": "4",
+          "image": "/img/icon-love-2.png",
+          "title": "Innovation",
+          "description": "We combine systematic development with creative thinking to design and continually improve practical tools for marriage and family life."
+        }
+      ]
     },
     "funfacts": [
       {
@@ -551,14 +602,14 @@
       }
     ],
     "testimonial": {
-      "subtitle": "Client Reviews",
+      "subtitle": "Client Reviews and Testimonials",
       "title": "What Our Clients Are Saying",
       "testimonials": [
         {
           "id": "1",
           "title": "Harry and Marry",
           "designation": "Happy Couples",
-          "description": "I was hesitant about seeking therapy for my relationship issues, but HaSMaR Institute made me feel comfortable and supported from the moment I walked in. The counselor's empathy and expertise helped me gain valuable insights.",
+          "description": "I was hesitant about seeking therapy for my relationship issues, but HaSMaR Global made me feel comfortable and supported from the moment I walked in. The counselor's empathy and expertise helped me gain valuable insights.",
           "image": "/img/testimonial01.png",
           "link": "#"
         },
@@ -566,7 +617,7 @@
           "id": "2",
           "title": "David and Rachel",
           "designation": "Happy Couples",
-          "description": "Attending the couples workshop at HaSMaR Institute was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
+          "description": "Attending the couples workshop at HaSMaR Global was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
           "image": "/img/testimonial02.png",
           "link": "#"
         },
@@ -574,7 +625,7 @@
           "id": "3",
           "title": "Michael and Emily",
           "designation": "Happy Couples",
-          "description": "HaSMaR Institute has been instrumental in helping us navigate the challenges of blending our families. The counselors provided us with practical strategies and emotional support as we worked through our differences.",
+          "description": "HaSMaR Global has been instrumental in helping us navigate the challenges of blending our families. The counselors provided us with practical strategies and emotional support as we worked through our differences.",
           "image": "/img/testimonial03.png",
           "link": "#"
         },
@@ -582,142 +633,182 @@
           "id": "4",
           "title": "Mark and Julia",
           "designation": "Happy Couples",
-          "description": "Attending the couples workshop at HaSMaR Institute was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
+          "description": "Attending the couples workshop at HaSMaR Global was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
           "image": "/img/testimonial03.png",
           "link": "#"
         }
       ]
+    },
+    "strengths": {
+      "subtitle": "Why Choose Us",
+      "title": "Our Core Distinctive",
+      "description": "We bring professional training, practical mentoring experience, and a Christian commitment to helping singles prepare for marriage and couples build honorable and sustainable marriages.",
+      "items": [
+        {
+          "title": "Certified Family Life Educators",
+          "description": "We draw on academic training and knowledge of marriage and family life to help you understand what it takes to build a healthy and lasting marriage."
+        },
+        {
+          "title": "Certified Master Life Coaches",
+          "description": "We are passionate about helping people grow. Through coaching, we help you clarify your goals, recognize what needs to change, and take practical steps toward it."
+        },
+        {
+          "title": "Experienced Couple Mentors",
+          "description": "We bring professionals with several decades of marriage mentoring experience to help couples navigate challenges and grow together."
+        },
+        {
+          "title": "Ordained Pastoral Counselors",
+          "description": "We understand that God has called, anointed, and sent us for this mission. We offer compassionate, biblically grounded counsel as you prepare for marriage or work to strengthen it."
+        },
+        {
+          "title": "Experienced Change Leaders",
+          "description": "We draw on practical experience in leading change to help you turn what you learn into habits that support your relationship over time."
+        }
+      ]
+    },
+    "mission": {
+      "title": "Our Mission",
+      "statement": "To equip individuals and couples to create and enjoy honorable and sustainable marriage relationships so they can lead successful family lives.",
+      "points": [
+        "We help marriage-minded singles prepare for marriage, engaged partners make informed decisions and prepare for life together, and married couples strengthen and sustain their relationships.",
+        "We do this through research-based assessments, marriage and family life education, coaching, mentoring, pastoral counseling, and practical resources."
+      ]
+    },
+    "vision": {
+      "title": "Our Vision",
+      "statement": "To be a passionate and trustworthy global leader in marriage and family life education and support in a spirit of excellence."
+    },
+    "motto": {
+      "label": "Our Motto",
+      "title": "We Are Better Together",
+      "text": "Because We Become… Richer, Safer, Warmer, and Stronger"
     }
   },
-  "programs":{
+  "programs": {
     "pageheader": {
-      "title": "Individuals and Couples",
+      "title": "Our Flagship Programs",
       "subtitle": "We offer tailored support and resources to help couples strengthen",
       "image": "/img/page_header_bg.jpg"
     },
+    "intro": "HaSMaR Global offers five flagship programs to help individuals and couples prepare for, build, and enjoy honorable and sustainable marriages.",
     "couplesvideo": [
       {
-        "id": "1",
-        "title": "HaSMaR Readiness Program",
-        "description": "Welcome to the Single Young Adults section of HaSMaR Institute! Are you a young adult navigating the complexities of relationships and personal growth?",
-        "image": "/img/product01.jpg",
+        "id": "readiness",
+        "title": "HaSMaR Readiness Assessment and The Marriage Readiness Blueprint",
+        "description": "For Marriage-Minded Single Adults\n\nHow Prepared Are You for the Responsibilities of Marriage?\n\nThe HaSMaR Readiness Assessment helps single adults examine their readiness across 12 areas and 48 marriage-relevant characteristics. The Marriage Readiness Blueprint offers principles, strategies, and actions to help participants build on their strengths and work on the areas identified in their Discovery Session.",
+        "image": "/img/programs/readiness.webp",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
       },
       {
-        "id": "2",
-        "title": "HaSMaR Proper Match Program",
-        "description": "Congratulations on your journey together! Whether you're in the exciting phase of dating or planning your future as engaged partners.",
-        "image": "/img/product02.jpg",
+        "id": "proper-match",
+        "title": "HaSMaR Proper Match Assessment and The Marriage Alignment Blueprint",
+        "description": "For Engaged Partners\n\nHow aligned are you on the decisions that will shape your marriage?\n\nThe HaSMaR Proper Match Assessment helps engaged partners explore three dimensions of their relationship.\n\nThe Marriage Alignment Blueprint guides conversations about where they are aligned, where differences need attention, and what they want to put in place before marriage.\n\nCompatibility looks at where they agree on important matters.\n\nHonorability considers how they treat each other.\n\nSustainability examines the habits, plans, and support they have in place to sustain their relationship.",
+        "image": "/img/programs/proper-match.webp",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
       },
       {
-        "id": "3",
-        "title": "HaSMaR Better Together Program",
-        "description": "Welcome to the Actively Married Couples section of HaSMaR Institute! Your commitment to each other is the cornerstone of your relationship.",
-        "image": "/img/product03.jpg",
+        "id": "better-together",
+        "title": "HaSMaR Better Together Assessment and Valuable Decorations for Your Marriage",
+        "description": "For Married Couples\n\nWhat is working well in your marriage, and what deserves more attention?\n\nThe HaSMaR Better Together Assessment helps spouses reflect on the relationship they have built and identify where they want to grow together. Valuable Decorations for Your Marriage offers practical ways to deepen friendship, express appreciation, strengthen communication, and care for each other through changing seasons of family life.",
+        "image": "/img/programs/better-together.webp",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
       },
       {
-        "id": "4",
-        "title": "HaSMaR Better Chance Program",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce.",
-        "image": "/img/product02.jpg",
+        "id": "nobleman",
+        "title": "The NobleMan Development Assessment and The NobleMan Blueprint",
+        "description": "For Family-Minded Men\n\nThe NobleMan Development Assessment helps men reflect on seven areas of growth, including identity and purpose, self-mastery, love and emotional intelligence, fatherhood, and family legacy. The NobleMan Blueprint draws on biblical principles to help men develop the character and habits needed to contribute to their families with integrity, care, and responsibility.",
+        "image": "/img/programs/nobleman.webp",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
       },
       {
-        "id": "4",
-        "title": "The Emperor—Just for Men",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce.",
-        "image": "/img/product02.jpg",
-        "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
-        "buttonTitle": "Watch Our Demo",
-        "link": "#"
-      },
-      {
-        "id": "4",
-        "title": "The First Lady—Just for Women",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce.",
-        "image": "/img/product02.jpg",
+        "id": "virtuous-woman",
+        "title": "The Virtuous Woman Development Assessment and The Virtuous Woman Blueprint",
+        "description": "For Family-Minded Women\n\nThe Virtuous Woman Development Assessment helps women reflect on the personal, spiritual, and vocational aspects of their lives. The Virtuous Woman Blueprint offers biblical guidance and practical actions for developing their gifts, strengthening relationships, and contributing to their personal and vocational development and family life with wisdom, dignity, and confidence.",
+        "image": "/img/programs/virtuous-woman.webp",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
       }
     ]
   },
-  "assessments":{
+  "assessments": {
     "pageheader": {
-      "title": "Individuals and Couples",
+      "title": "Our High Quality Assessments",
       "subtitle": "We offer tailored support and resources to help couples strengthen",
       "image": "/img/page_header_bg.jpg"
     },
-    "assessments":[
+    "assessments": [
       {
-        "id": "1",
-        "title": "HaSMaR Readiness Program",
-        "image": "/img/1.png",
-        "url": "#123"
+        "id": "readiness",
+        "title": "HaSMaR Readiness Assessment",
+        "audience": "For Marriage-Minded Single Adults",
+        "image": "/img/programs/readiness.webp",
+        "description": "How ready are you for marriage? This assessment helps you examine 12 areas of personal readiness, including emotional and spiritual maturity, communication, finances, and family life. Your results highlight strengths you can bring into marriage and areas you can develop as you prepare for the responsibilities of building a life together.",
+        "url": "/contact"
       },
       {
-        "id": "2",
+        "id": "proper-match",
         "title": "HaSMaR Proper Match Assessment",
-        "image": "/img/2.png",
-        "url": "#"
+        "audience": "For Engaged Partners",
+        "image": "/img/programs/proper-match.webp",
+        "description": "Explore three dimensions of your relationship before marriage. Compatibility examines how well you align on important matters. Honorability considers how you treat each other. Sustainability looks at the habits, plans, and support you have in place for married life. Use your results to guide conversations and make informed decisions together.",
+        "url": "/contact"
       },
       {
-        "id": "3",
+        "id": "better-together",
         "title": "HaSMaR Better Together Assessment",
-        "image": "/img/3.png",
-        "url": "#"
+        "audience": "For Married Couples",
+        "image": "/img/programs/better-together.webp",
+        "description": "Take stock of what is working well in your marriage and decide where you want to grow together. This assessment invites you to reflect on your emotional connection, communication, shared responsibilities, and responses to conflict. Use your results to identify habits worth keeping and changes you can work on as a couple.",
+        "url": "/contact"
       },
       {
-        "id": "4",
-        "title": "HaSMaR Better Chance Assessment",
-        "image": "/img/4.png",
-        "url": "#"
+        "id": "nobleman",
+        "title": "The NobleMan Development Assessment",
+        "audience": "For Family-Minded Men",
+        "image": "/img/programs/nobleman.webp",
+        "description": "Explore seven areas of development that shape how you show up in marriage and family life. Reflect on your identity and purpose, self-mastery, emotional intelligence, preparation for fatherhood, and the legacy you want to build. Your results help you identify where to grow as a man, husband, or father.",
+        "url": "/contact"
       },
       {
-        "id": "5",
-        "title": "The Emperor Assessment",
-        "image": "/img/5.png",
-        "url": "#"
-      },
-      {
-        "id": "6",
-        "title": "The First Lady Assessment",
-        "image": "/img/6.png",
-        "url": "#"
+        "id": "virtuous-woman",
+        "title": "The Virtuous Woman Development Assessment",
+        "audience": "For Family-Minded Women",
+        "image": "/img/programs/virtuous-woman.webp",
+        "description": "This assessment invites you to reflect on your character, spiritual growth, relationships, and sense of purpose. Consider how you use your gifts, make decisions, and contribute to family life. Your results help you recognize strengths and set priorities for the woman you aspire to become.",
+        "url": "/contact"
       }
     ]
   },
   "couplespage": {
     "pageheader": {
-      "title": "Individuals and Couples",
+      "title": "Who We Serve",
       "subtitle": "We offer tailored support and resources to help couples strengthen",
       "image": "/img/page_header_bg.jpg"
     },
     "couplesvideo": [
       {
         "id": "1",
-        "title": "Never-Married Singles",
-        "description": "Welcome to the Single Young Adults section of HaSMaR Institute! Are you a young adult navigating the complexities of relationships and personal growth?",
-        "image": "/img/product01.jpg",
+        "title": "Marriage-Minded Single Adults",
+        "description": "We help marriage-minded single adults prepare intentionally for marriage. Through assessments, a guided Discovery Session, and marriage readiness education, they identify personal strengths, recognize areas for growth, and develop habits and skills they can bring into a future marriage.",
+        "image": "/img/audience/singles.webp",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
       },
       {
         "id": "2",
-        "title": "Dating or Engaged",
-        "description": "Congratulations on your journey together! Whether you're in the exciting phase of dating or planning your future as engaged partners.",
-        "image": "/img/product02.jpg",
+        "title": "Dating and Engaged Partners",
+        "description": "We help couples who are seriously considering marriage clarify their expectations, explore their compatibility, and make informed decisions about their future together.",
+        "image": "/img/product01.jpg",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
@@ -725,17 +816,17 @@
       {
         "id": "3",
         "title": "Married Couples",
-        "description": "Welcome to the Actively Married Couples section of HaSMaR Institute! Your commitment to each other is the cornerstone of your relationship.",
-        "image": "/img/product03.jpg",
+        "description": "We help spouses enrich and sustain their marriages. Couples build on the strengths they already share, deepen their friendship, improve how they communicate and resolve disagreements, and develop habits that support their marriage through changing seasons of life.",
+        "image": "/img/aboutImg01.jpg",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
       },
       {
         "id": "4",
-        "title": "Divorced Men and Women",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce.",
-        "image": "/img/product02.jpg",
+        "title": "Divorced Men and Women Considering Remarriage",
+        "description": "We help divorced individuals renew their hope for marriage, reflect on what they learned from their previous marriage, and clarify what they need before making a new commitment. We also help them prepare for the realities of remarriage, including new family roles and blended family relationships where applicable.",
+        "image": "/img/audience/remarriage.webp",
         "video": "https://www.youtube.com/watch?v=9xwazD5SyVg",
         "buttonTitle": "Watch Our Demo",
         "link": "#"
@@ -780,35 +871,35 @@
       }
     ],
     "process": {
-      "title": "Simple and Easy Methods",
+      "title": "How HaSMaR Works",
       "stats": [
         {
-          "title": "Find a Facilitator",
-          "description": "Begin your journey to lifelong love by finding a skilled facilitator who will guide you through the process of healing."
+          "title": "Connect with a HaSMaR Facilitator",
+          "description": "Tell us where you are in your marriage journey. Your facilitator will help you choose the assessment that fits your stage and explain what to expect."
         },
         {
-          "title": "Take the Assessment",
-          "description": "Take the first step towards understanding your relationship dynamics by taking our comprehensive assessment."
+          "title": "Complete Your Assessment",
+          "description": "Take a structured assessment to understand your strengths and identify areas for growth. Depending on your stage, you’ll explore your readiness for marriage, your alignment as partners, or ways to strengthen your marriage."
         },
         {
-          "title": "We Work Our Magic",
-          "description": "Once you've completed the assessment, our facilitators will work their magic to tailor a personalized plan."
+          "title": "Attend Your Discovery Session",
+          "description": "Meet with your facilitator for a one-hour Discovery Session to review your personalized report. Together, you’ll discuss what the results mean for you, identify your priorities, and agree on practical next steps."
         },
         {
-          "title": "Enjoy Lifelong Love",
-          "description": "Embark on a journey of growth, healing, and transformation with the support of our institute. By committing to the process."
+          "title": "Put Your Plan into Practice",
+          "description": "Build on what you learned through marriage and family life education. Depending on your needs, coaching, mentoring, or pastoral counseling can support you as you work toward building or strengthening an honorable and sustainable marriage."
         }
       ]
     },
     "testimonial": {
-      "subtitle": "Client Reviews",
+      "subtitle": "Client Reviews and Testimonials",
       "title": "What Our Clients Are Saying",
       "testimonials": [
         {
           "id": "1",
           "title": "Harry and Marry",
           "designation": "Happy Couples",
-          "description": "I was hesitant about seeking therapy for my relationship issues, but HaSMaR Institute made me feel comfortable and supported from the moment I walked in. The counselor's empathy and expertise helped me gain valuable insights.",
+          "description": "I was hesitant about seeking therapy for my relationship issues, but HaSMaR Global made me feel comfortable and supported from the moment I walked in. The counselor's empathy and expertise helped me gain valuable insights.",
           "image": "/img/testimonial01.png",
           "link": "#"
         },
@@ -816,7 +907,7 @@
           "id": "2",
           "title": "David and Rachel",
           "designation": "Happy Couples",
-          "description": "Attending the couples workshop at HaSMaR Institute was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
+          "description": "Attending the couples workshop at HaSMaR Global was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
           "image": "/img/testimonial02.png",
           "link": "#"
         },
@@ -824,7 +915,7 @@
           "id": "3",
           "title": "Michael and Emily",
           "designation": "Happy Couples",
-          "description": "HaSMaR Institute has been instrumental in helping us navigate the challenges of blending our families. The counselors provided us with practical strategies and emotional support as we worked through our differences.",
+          "description": "HaSMaR Global has been instrumental in helping us navigate the challenges of blending our families. The counselors provided us with practical strategies and emotional support as we worked through our differences.",
           "image": "/img/testimonial03.png",
           "link": "#"
         },
@@ -832,9 +923,47 @@
           "id": "4",
           "title": "Mark and Julia",
           "designation": "Happy Couples",
-          "description": "Attending the couples workshop at HaSMaR Institute was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
+          "description": "Attending the couples workshop at HaSMaR Global was one of the best decisions we ever made. It helped us reconnect, rediscover our love for each other, and strengthen our bond. We highly recommend their workshops.",
           "image": "/img/testimonial03.png",
           "link": "#"
+        }
+      ]
+    },
+    "intro": "HaSMaR Global designs its programs, services, resources, and tools for people at four stages of the marriage journey. We help each person or couple identify what they need at their stage and take practical steps toward an honorable and sustainable marriage.",
+    "table": {
+      "title": "The HaSMaR Process for Marriage Preparation and Enrichment",
+      "paragraphs": [
+        "At HaSMaR Global, our experience comes together in a three-stage process.",
+        "We begin with an assessment, explore the results in a Discovery Session, and use what we learn to guide education and ongoing support. We apply this approach to marriage-minded singles preparing for marriage, engaged partners preparing for life together, and married couples strengthening their relationships."
+      ],
+      "columns": [
+        "Area of experience",
+        "How it supports the process"
+      ],
+      "rows": [
+        {
+          "area": "HaSMaR Assessments",
+          "support": "Helps participants understand where they stand and what deserves attention."
+        },
+        {
+          "area": "Discovery Sessions",
+          "support": "Help participants interpret their results and set priorities for growth."
+        },
+        {
+          "area": "Marriage Education",
+          "support": "Builds biblical understanding and practical skills for marriage and family life."
+        },
+        {
+          "area": "Coaching",
+          "support": "Helps participants set goals, practice new skills, and follow through on commitments."
+        },
+        {
+          "area": "Mentoring",
+          "support": "Offers encouragement and perspective as participants navigate decisions and transitions."
+        },
+        {
+          "area": "Pastoral Counseling",
+          "support": "Provides faith-centered care when personal, spiritual, or relational concerns call for more focused support."
         }
       ]
     }
@@ -853,48 +982,48 @@
       },
       {
         "id": "2",
-        "title": "How do I know if my marriage could benefit from HaSMaR Institute's services?",
+        "title": "How do I know if my marriage could benefit from HaSMaR Global's services?",
         "description": "Congratulations on your journey together! Whether you're in the exciting phase of dating or planning your future as engaged partners."
       },
       {
         "id": "3",
         "title": "What if my partner and I have different communication styles?",
-        "description": "Welcome to the Actively Married Couples section of HaSMaR Institute! Your commitment to each other is the cornerstone of your relationship."
+        "description": "Welcome to the Actively Married Couples section of HaSMaR Global! Your commitment to each other is the cornerstone of your relationship."
       },
       {
         "id": "4",
-        "title": "Is marriage counseling at HaSMaR Institute only for couples in crisis?",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
+        "title": "Is marriage counseling at HaSMaR Global only for couples in crisis?",
+        "description": "HaSMaR Global offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
       },
       {
         "id": "5",
         "title": "What if my partner refuses to attend marriage counseling?",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
+        "description": "HaSMaR Global offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
       },
       {
         "id": "6",
-        "title": "How do I find the right marriage counselor at HaSMaR Institute for us?",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
+        "title": "How do I find the right marriage counselor at HaSMaR Global for us?",
+        "description": "HaSMaR Global offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
       },
       {
         "id": "7",
         "title": "Can marriage counseling help us if we're on the brink of divorce?",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
+        "description": "HaSMaR Global offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
       },
       {
         "id": "8",
-        "title": "How long does marriage counseling typically last at HaSMaR Institute?",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
+        "title": "How long does marriage counseling typically last at HaSMaR Global?",
+        "description": "HaSMaR Global offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
       },
       {
         "id": "9",
-        "title": "How much does marriage counseling at HaSMaR Institute cost?",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
+        "title": "How much does marriage counseling at HaSMaR Global cost?",
+        "description": "HaSMaR Global offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
       },
       {
         "id": "10",
         "title": "What if my partner and I have different goals for our relationship?",
-        "description": "HaSMaR Institute offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
+        "description": "HaSMaR Global offers compassionate support and resources to help divorced men and women heal, grow, and rediscover joy after divorce."
       }
     ]
   },
@@ -923,7 +1052,7 @@
       ],
       "stat": {
         "image": "/img/testimonial01.png",
-        "quotes": "“Attending the couples workshop at HaSMaR Institute was one of the best decisions we ever made. helped us reconnect”",
+        "quotes": "“Attending the couples workshop at HaSMaR Global was one of the best decisions we ever made. helped us reconnect”",
         "author": "-Michael and Emily"
       },
       "image": "/img/aboutImg01.jpg",
@@ -1021,7 +1150,8 @@
           "description": "Nurturing Lasting Connections: Together, Let's Cultivate Strong Marriages."
         }
       ]
-    }
+    },
+    "text": "Family Life Educators, Pastors, Young Adults Ministers, Men and Women Ministry Leaders, Marriage Counselors, Coaches, and Mentors."
   },
   "contactpage": {
     "pageheader": {
@@ -1031,7 +1161,7 @@
     },
     "contact": {
       "subtitle": "Contact With Us",
-      "title": "Connect with HaSMaR Institute",
+      "title": "Connect with HaSMaR Global",
       "stat": [
         {
           "icon": "phone",
@@ -1052,7 +1182,7 @@
       "form": [
         {
           "type": "text",
-          "name": "text",
+          "name": "name",
           "required": true,
           "text": "Your Name*"
         },
@@ -1064,7 +1194,7 @@
         },
         {
           "type": "tel",
-          "name": "tel",
+          "name": "phone",
           "required": true,
           "text": "Your Phone*"
         },
@@ -1077,7 +1207,8 @@
         {
           "type": "textarea",
           "name": "message",
-          "text": "Type Your Message*"
+          "text": "Type Your Message*",
+          "required": true
         },
         {
           "type": "submit",
@@ -1129,15 +1260,15 @@
       "subtitle": "We understand that your privacy is important.",
       "image": "/img/page_header_bg.jpg"
     },
-    "content": "<p class=\"lead\">At HaSMaR Institute, we understand that your privacy is important. This Privacy Policy outlines the types of personal information we receive and collect when you use our website and how we safeguard your information. By using our website, you consent to the collection, use, and disclosure of your personal information as described in this Privacy Policy.</p>\n<h3>Information Collection and Use</h3>\n<p>When you visit our website, we may collect certain information automatically, including your IP address, browser type, operating system, referring URLs, date and time of your visits, and other data. We may use cookies and other tracking technologies to personalize your experience, analyze trends, administer the site, track users' movements around the site, and gather demographic information.</p>\n<p>If you choose to contact us or subscribe to our newsletter, we may collect additional personal information such as your name, email address, phone number, and any other information you provide voluntarily.</p>\n<h3>Use of Information</h3>\n<p>We may use the information we collect for various purposes, including to provide and improve our services, communicate with you, send you newsletters and promotional materials, respond to your inquiries, and conduct research and analysis.</p>\n<h3>Information Sharing</h3>\n<p>We may share your personal information with third-party service providers who assist us in operating our website, conducting our business, or servicing you. These third parties are obligated to maintain the confidentiality of your information and are prohibited from using your personal information for any other purpose.</p>\n<p>We may also disclose your personal information when required by law, such as to comply with a subpoena, legal proceedings, or similar legal process.</p>\n<h3>Data Security</h3>\n<p>We take reasonable measures to protect your personal information from unauthorized access, use, alteration, or disclosure. However, no method of transmission over the Internet or electronic storage is 100% secure, and we cannot guarantee the absolute security of your information.</p>\n<h3>Links to Other Sites</h3>\n<p>Our website may contain links to third-party websites that are not operated by us. We have no control over, and assume no responsibility for, the content, privacy policies, or practices of any third-party sites or services.</p>\n<h3>Changes to This Privacy Policy</h3>\n<p>We reserve the right to update or change our Privacy Policy at any time. Any changes will be posted on this page, with an updated date at the bottom of the page. We encourage you to review this Privacy Policy periodically for any changes.</p>\n<p>At HaSMaR Institute, accessible from www.hasmar.com, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by HaSMaR Institute and how we use it. If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.</p>\n<h3>Log Files</h3>\n<p>HaSMaR Institute follows a standard procedure of using log files.</p>"
+    "content": "<p class=\"lead\">At HaSMaR Global, we understand that your privacy is important. This Privacy Policy outlines the types of personal information we receive and collect when you use our website and how we safeguard your information. By using our website, you consent to the collection, use, and disclosure of your personal information as described in this Privacy Policy.</p>\n<h3>Information Collection and Use</h3>\n<p>When you visit our website, we may collect certain information automatically, including your IP address, browser type, operating system, referring URLs, date and time of your visits, and other data. We may use cookies and other tracking technologies to personalize your experience, analyze trends, administer the site, track users' movements around the site, and gather demographic information.</p>\n<p>If you choose to contact us or subscribe to our newsletter, we may collect additional personal information such as your name, email address, phone number, and any other information you provide voluntarily.</p>\n<h3>Use of Information</h3>\n<p>We may use the information we collect for various purposes, including to provide and improve our services, communicate with you, send you newsletters and promotional materials, respond to your inquiries, and conduct research and analysis.</p>\n<h3>Information Sharing</h3>\n<p>We may share your personal information with third-party service providers who assist us in operating our website, conducting our business, or servicing you. These third parties are obligated to maintain the confidentiality of your information and are prohibited from using your personal information for any other purpose.</p>\n<p>We may also disclose your personal information when required by law, such as to comply with a subpoena, legal proceedings, or similar legal process.</p>\n<h3>Data Security</h3>\n<p>We take reasonable measures to protect your personal information from unauthorized access, use, alteration, or disclosure. However, no method of transmission over the Internet or electronic storage is 100% secure, and we cannot guarantee the absolute security of your information.</p>\n<h3>Links to Other Sites</h3>\n<p>Our website may contain links to third-party websites that are not operated by us. We have no control over, and assume no responsibility for, the content, privacy policies, or practices of any third-party sites or services.</p>\n<h3>Changes to This Privacy Policy</h3>\n<p>We reserve the right to update or change our Privacy Policy at any time. Any changes will be posted on this page, with an updated date at the bottom of the page. We encourage you to review this Privacy Policy periodically for any changes.</p>\n<p>At HaSMaR Global, accessible from www.hasmar.com, one of our main priorities is the privacy of our visitors. This Privacy Policy document contains types of information that is collected and recorded by HaSMaR Global and how we use it. If you have additional questions or require more information about our Privacy Policy, do not hesitate to contact us.</p>\n<h3>Log Files</h3>\n<p>HaSMaR Global follows a standard procedure of using log files.</p>"
   },
   "termsconditionspage": {
     "pageheader": {
-      "title": "Terms and Conditions",
+      "title": "Terms of Use",
       "subtitle": "We assume you accept these terms and conditions.",
       "image": "/img/page_header_bg.jpg"
     },
-    "content": "<p class=\"lead\">Welcome to HaSMaR Institute! These terms and conditions outline the rules and regulations for the use of our website. By accessing this website, we assume you accept these terms and conditions. Do not continue to use HaSMaR Institute if you do not agree to take all of the terms and conditions stated on this page.</p>\n<h3>Cookies</h3>\n<p>We employ the use of cookies. By accessing HaSMaR Institute, you agreed to use cookies in agreement with the HaSMaR Institute's Privacy Policy.</p>\n<h3>License</h3>\n<p>Unless otherwise stated, HaSMaR Institute and/or its licensors own the intellectual property rights for all material on HaSMaR Institute. All intellectual property rights are reserved. You may access this from HaSMaR Institute for your own personal use subjected to restrictions set in these terms and conditions.</p>\n<h3>Restrictions</h3>\n<p>You are specifically restricted from all of the following:</p>\n<ul>\n    <li>Publishing any website material in any other media.</li>\n    <li>Selling, sub-licensing, and/or otherwise commercializing any website material.</li>\n    <li>Publicly performing and/or showing any website material. Using this website in any way that is or may be damaging to this website.</li>\n    <li>Using this website in any way that impacts user access to this website.</li>\n    <li>Using this website contrary to applicable laws and regulations, or in any way may cause harm to the website.</li>\n    <li>Engaging in any data mining, data harvesting, data extracting, or any other similar activity in relation.</li>\n    <li>Using this website to engage in any advertising or marketing.</li>\n</ul>\n<p>We reserve the right to request that you remove all links or any particular link to our Website. You agree to immediately remove all links to our Website upon request. We also reserve the right to amend these terms and conditions and its linking policy at any time. By continuously linking to our Website, you agree to be bound to and follow these linking terms and conditions.</p>\n<h3>Disclaimer</h3>\n<p>To the maximum extent permitted by applicable law, we exclude all representations, warranties, and conditions relating to our website and the use of this website. Nothing in this disclaimer will:</p>\n<ul>\n    <li>Limit or exclude our or your liability for death or personal injury.</li>\n    <li>Limit or exclude our or your liability for fraud or fraudulent misrepresentation.</li>\n    <li>Limit any of our or your liabilities in any way that is not permitted under applicable law.</li>\n    <li>Exclude any of our or your liabilities that may not be excluded under applicable law.</li>\n</ul>\n<h3>Limitation of liability</h3>\n<p>In no event shall HaSMaR Institute, nor any of its officers, directors, and employees, be liable to you for anything arising out of or in any way connected with your use of this Website, whether such liability is under contract, tort, or otherwise, and HaSMaR Institute, including its officers, directors, and employees shall not be liable for any indirect, consequential, or special liability arising out of or in any way related to your use of this Website.</p>\n<h3>Indemnification</h3>\n<p>You hereby indemnify to the fullest extent HaSMaR Institute from and against any and all liabilities, costs, demands, causes of action, damages, and expenses (including reasonable attorney’s fees) arising out of or in any way related to your breach of any of the provisions of these Terms.</p>\n<h3>Variation of Terms</h3>\n<p>HaSMaR Institute is permitted to revise these Terms at any time as it sees fit, and by using this Website, you are expected to review these Terms on a regular basis.</p>"
+    "content": "<p class=\"lead\">Welcome to HaSMaR Global! These terms and conditions outline the rules and regulations for the use of our website. By accessing this website, we assume you accept these terms and conditions. Do not continue to use HaSMaR Global if you do not agree to take all of the terms and conditions stated on this page.</p>\n<h3>Cookies</h3>\n<p>We employ the use of cookies. By accessing HaSMaR Global, you agreed to use cookies in agreement with HaSMaR Global's Privacy Policy.</p>\n<h3>License</h3>\n<p>Unless otherwise stated, HaSMaR Global and/or its licensors own the intellectual property rights for all material on HaSMaR Global. All intellectual property rights are reserved. You may access this from HaSMaR Global for your own personal use subjected to restrictions set in these terms and conditions.</p>\n<h3>Restrictions</h3>\n<p>You are specifically restricted from all of the following:</p>\n<ul>\n    <li>Publishing any website material in any other media.</li>\n    <li>Selling, sub-licensing, and/or otherwise commercializing any website material.</li>\n    <li>Publicly performing and/or showing any website material. Using this website in any way that is or may be damaging to this website.</li>\n    <li>Using this website in any way that impacts user access to this website.</li>\n    <li>Using this website contrary to applicable laws and regulations, or in any way may cause harm to the website.</li>\n    <li>Engaging in any data mining, data harvesting, data extracting, or any other similar activity in relation.</li>\n    <li>Using this website to engage in any advertising or marketing.</li>\n</ul>\n<p>We reserve the right to request that you remove all links or any particular link to our Website. You agree to immediately remove all links to our Website upon request. We also reserve the right to amend these terms and conditions and its linking policy at any time. By continuously linking to our Website, you agree to be bound to and follow these linking terms and conditions.</p>\n<h3>Disclaimer</h3>\n<p>To the maximum extent permitted by applicable law, we exclude all representations, warranties, and conditions relating to our website and the use of this website. Nothing in this disclaimer will:</p>\n<ul>\n    <li>Limit or exclude our or your liability for death or personal injury.</li>\n    <li>Limit or exclude our or your liability for fraud or fraudulent misrepresentation.</li>\n    <li>Limit any of our or your liabilities in any way that is not permitted under applicable law.</li>\n    <li>Exclude any of our or your liabilities that may not be excluded under applicable law.</li>\n</ul>\n<h3>Limitation of liability</h3>\n<p>In no event shall HaSMaR Global, nor any of its officers, directors, and employees, be liable to you for anything arising out of or in any way connected with your use of this Website, whether such liability is under contract, tort, or otherwise, and HaSMaR Global, including its officers, directors, and employees shall not be liable for any indirect, consequential, or special liability arising out of or in any way related to your use of this Website.</p>\n<h3>Indemnification</h3>\n<p>You hereby indemnify to the fullest extent HaSMaR Global from and against any and all liabilities, costs, demands, causes of action, damages, and expenses (including reasonable attorney’s fees) arising out of or in any way related to your breach of any of the provisions of these Terms.</p>\n<h3>Variation of Terms</h3>\n<p>HaSMaR Global is permitted to revise these Terms at any time as it sees fit, and by using this Website, you are expected to review these Terms on a regular basis.</p>"
   },
   "signin": {
     "title": "Log In",
@@ -1168,35 +1299,67 @@
           "questions": [
             {
               "text": "Does your partner have a favorite type of cuisine?",
-              "options": ["Yes", "No", "N/A"]
+              "options": [
+                "Yes",
+                "No",
+                "N/A"
+              ]
             },
             {
               "text": "Has your partner ever traveled outside of their home country?",
-              "options": ["Yes", "No", "N/A"]
+              "options": [
+                "Yes",
+                "No",
+                "N/A"
+              ]
             },
             {
               "text": "Has your partner ever lived in another city or state?",
-              "options": ["Yes", "No", "N/A"]
+              "options": [
+                "Yes",
+                "No",
+                "N/A"
+              ]
             },
             {
               "text": "Does your partner enjoy reading books in their free time?",
-              "options": ["Yes", "No", "N/A"]
+              "options": [
+                "Yes",
+                "No",
+                "N/A"
+              ]
             },
             {
               "text": "Does your partner have a favorite type of cuisine?",
-              "options": ["Yes", "No", "N/A"]
+              "options": [
+                "Yes",
+                "No",
+                "N/A"
+              ]
             },
             {
               "text": "Has your partner ever traveled outside of their home country?",
-              "options": ["Yes", "No", "N/A"]
+              "options": [
+                "Yes",
+                "No",
+                "N/A"
+              ]
             },
             {
               "text": "Has your partner ever lived in another city or state?",
-              "options": ["Yes", "No", "N/A"]
+              "options": [
+                "Yes",
+                "No",
+                "N/A"
+              ]
             },
             {
               "text": "Does your partner enjoy reading books in their free time?",
-              "options": ["Yes", "No", "N/A"]
+              "options": [
+                "Yes",
+                "No",
+                "N/A"
+              ]
             }
           ],
           "button_prev": "Preview",

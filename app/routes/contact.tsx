@@ -1,24 +1,32 @@
-import { json, type MetaFunction } from "@remix-run/node";
+import {
+  json,
+  type ActionFunctionArgs,
+  type MetaFunction,
+} from "@remix-run/node";
 import PageHeader from "~/ui/PageHeader";
 import ContactCard from "~/ui/ContactCard";
 import SponsorCard from "~/ui/SponsorCard";
 
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
 import { useLoaderData } from "@remix-run/react";
+import { sendContactMessage } from "~/lib/contact.server";
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  const baseURL = process.env.VITE_BASE_URL;
-  const data = await api.get(baseURL + "/contactpage");
-  return json(data.data);
+  return json(content.contactpage);
+};
+
+export const action = async ({ request }: ActionFunctionArgs) => {
+  const { result, status } = await sendContactMessage(await request.formData());
+  return json(result, { status });
 };
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "Contact Us - HaSMaR" },
+    { title: "Contact Us - HaSMaR Global" },
     {
       name: "description",
-      content: "Connect with HaSMaR Institute",
+      content: "Connect with HaSMaR Global",
     },
     {
       name: "keywords",

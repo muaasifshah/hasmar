@@ -3,18 +3,16 @@ import PageHeader from "~/ui/PageHeader";
 import TypographyCard from "~/ui/TypographyCard";
 
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
 import { useLoaderData } from "@remix-run/react";
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  const baseURL = process.env.VITE_BASE_URL;
-  const data = await api.get(baseURL + "/privacypolicypage");
-  return json(data.data);
+  return json(content.privacypolicypage);
 };
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "Privacy Policy - HaSMaR" },
+    { title: "Privacy Policy - HaSMaR Global" },
     {
       name: "description",
       content: "We understand that your privacy is important.",

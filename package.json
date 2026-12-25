@@ -9,8 +9,7 @@
     "dev": "remix vite:dev",
     "lint": "eslint --ignore-path .gitignore --cache --cache-location ./node_modules/.cache/eslint .",
     "start": "remix-serve ./build/server/index.js",
-    "typecheck": "tsc",
-    "server": "json-server --watch app/db/data.json --port 5000"
+    "typecheck": "tsc"
   },
   "dependencies": {
     "@fontsource/ramaraja": "^5.0.13",

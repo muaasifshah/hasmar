@@ -1,5 +1,5 @@
-import { useEffect, useState } from "react";
-import { Form } from "@remix-run/react";
+import { useEffect, useRef, useState } from "react";
+import { useFetcher } from "@remix-run/react";
 import Icon from "./Icon/Icon";
 import { IconName } from "public/icons/name";
 import { Link } from "./Link";
@@ -129,27 +129,60 @@ const NewsletterForm = ({
   prefooter,
 }: {
   prefooter: FooterProps["footerData"]["prefooter"];
-}) => (
-  <div data-aos="fade-up" data-aos-delay="100">
-    <Form className="relative ml-auto flex flex-wrap items-center rounded-xl max-sm:justify-center max-sm:gap-4 sm:flex-nowrap">
-      <input
-        type="email"
-        placeholder={prefooter.newsletter.placeholder}
-        className="h-[3.75rem] w-full border border-white bg-transparent pl-[0.938rem] text-white focus:border-white/80 focus:outline-none max-sm:rounded-xl sm:rounded-l-xl sm:border-r-0"
-      />
-      <button
-        type="submit"
-        className="inline-flex h-[3.75rem] items-center justify-center whitespace-nowrap bg-blue-brand px-6 py-3 text-base font-medium tracking-[0.04rem] text-white transition-[filter] hover:brightness-[1.08] focus:outline-none focus:ring-2 focus:ring-blue-200 focus:ring-offset-2 focus:ring-offset-transparent focus:brightness-[1.08] active:brightness-[1] max-sm:w-full max-sm:rounded-xl sm:rounded-r-xl xl:text-[1.125rem]"
+}) => {
+  const fetcher = useFetcher<{ ok: boolean; error: string }>();
+  const formRef = useRef<HTMLFormElement>(null);
+  const isSending = fetcher.state !== "idle";
+
+  useEffect(() => {
+    if (fetcher.state === "idle" && fetcher.data?.ok) {
+      formRef.current?.reset();
+    }
+  }, [fetcher.state, fetcher.data]);
+
+  return (
+    <div data-aos="fade-up" data-aos-delay="100">
+      <fetcher.Form
+        ref={formRef}
+        method="post"
+        action="/newsletter"
+        className="relative ml-auto flex flex-wrap items-center rounded-xl max-sm:justify-center max-sm:gap-4 sm:flex-nowrap"
       >
-        <Icon
-          id="paper-plane"
-          className="mr-2 inline-block h-4 w-4 fill-current"
+        <input
+          type="email"
+          name="email"
+          required
+          aria-label={prefooter.newsletter.placeholder}
+          placeholder={prefooter.newsletter.placeholder}
+          className="h-[3.75rem] w-full border border-white bg-transparent pl-[0.938rem] text-white focus:border-white/80 focus:outline-none max-sm:rounded-xl sm:rounded-l-xl sm:border-r-0"
         />
-        {prefooter.newsletter.buttonTitle}
-      </button>
-    </Form>
-  </div>
-);
+        <input
+          type="text"
+          name="website"
+          tabIndex={-1}
+          autoComplete="off"
+          aria-hidden="true"
+          className="hidden"
+        />
+        <button
+          type="submit"
+          disabled={isSending}
+          className="inline-flex h-[3.75rem] items-center justify-center whitespace-nowrap bg-blue-brand px-6 py-3 text-base font-medium tracking-[0.04rem] text-white transition-[filter] hover:brightness-[1.08] focus:outline-none focus:ring-2 focus:ring-blue-200 focus:ring-offset-2 focus:ring-offset-transparent focus:brightness-[1.08] active:brightness-[1] disabled:opacity-60 max-sm:w-full max-sm:rounded-xl sm:rounded-r-xl xl:text-[1.125rem]"
+        >
+          <Icon
+            id="paper-plane"
+            className="mr-2 inline-block h-4 w-4 fill-current"
+          />
+          {prefooter.newsletter.buttonTitle}
+        </button>
+      </fetcher.Form>
+      <p role="status" className="mt-2 text-white">
+        {!isSending && fetcher.data?.ok && "Thank you for subscribing."}
+        {!isSending && fetcher.data?.error}
+      </p>
+    </div>
+  );
+};
 
 const AboutSection = ({
   about,

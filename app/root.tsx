@@ -18,20 +18,12 @@ import "glightbox/dist/css/glightbox.min.css";
 import Footer from "./ui/Footer";
 import { json } from "@remix-run/node";
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
 
 import { GlobalLoading } from "./ui/global-loading";
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  try {
-    const baseURL = process.env.VITE_BASE_URL;
-    const data = await api.get(baseURL + "/footer");
-    return json(data.data);
-  } catch (error) {
-    console.error("Failed to load footer data:", error);
-    // Return a meaningful error response
-    return json({ error: "Failed to load footer data" }, { status: 500 });
-  }
+  return json(content.footer);
 };
 
 export function ErrorBoundary() {

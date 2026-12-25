@@ -6,18 +6,17 @@ import FeaturesCard from "~/ui/AudienceFeaturesCard";
 import ProcessCard from "~/ui/ProcessCard";
 
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
+import Section from "~/ui/Section";
 import { useLoaderData } from "@remix-run/react";
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  const baseURL = process.env.VITE_BASE_URL;
-  const data = await api.get(baseURL + "/programs");
-  return json(data.data);
+  return json(content.programs);
 };
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "Programs - HaSMaR" },
+    { title: "Programs - HaSMaR Global" },
     {
       name: "description",
       content:
@@ -32,11 +31,15 @@ export const meta: MetaFunction = () => {
 };
 
 export default function Audience() {
-  const { pageheader, testimonial, couplesvideo, features, process } =
-    useLoaderData<typeof loader>();
+  const { pageheader, couplesvideo, intro } = useLoaderData<typeof loader>();
   return (
     <>
       <PageHeader pageheader={pageheader} />
+      <Section>
+        <p className="mx-auto max-w-3xl text-center text-lg leading-8 text-gray-900 dark:text-white">
+          {intro}
+        </p>
+      </Section>
       <CouplesvideoCard couplesvideo={couplesvideo} />
     </>
   );

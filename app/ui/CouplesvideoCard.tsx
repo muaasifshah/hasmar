@@ -31,7 +31,7 @@ export default function CouplesvideoCard({ couplesvideo }: CouplesvideoProps) {
               <h4 className="mb-2 text-2xl font-bold capitalize tracking-wide text-gray-900 dark:text-white lg:mb-3.5">
                 {item.title}
               </h4>
-              <p className="mb-5 text-gray-600 dark:text-white lg:mb-8">
+              <p className="mb-5 whitespace-pre-line text-gray-600 dark:text-white lg:mb-8">
                 {item.description}
               </p>
               {item.image && (

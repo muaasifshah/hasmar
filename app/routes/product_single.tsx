@@ -3,18 +3,16 @@ import PageHeader from "~/ui/PageHeader";
 import ProductSingleCard from "~/ui/ProductSingleCard";
 
 import { LoaderFunctionArgs } from "@remix-run/node";
-import api from "~/http/api";
+import content from "~/db/content";
 import { useLoaderData } from "@remix-run/react";
 
 export const loader = async ({}: LoaderFunctionArgs) => {
-  const baseURL = process.env.VITE_BASE_URL;
-  const data = await api.get(baseURL + "/product");
-  return json(data.data);
+  return json(content.product);
 };
 
 export const meta: MetaFunction = () => {
   return [
-    { title: "Product Single - HaSMaR" },
+    { title: "Product Single - HaSMaR Global" },
     {
       name: "description",
       content: "We understand that your privacy is important.",
